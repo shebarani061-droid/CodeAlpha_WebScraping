@@ -1,0 +1,24 @@
+RUN THIS PROJECT IN VS CODE (WINDOWS)
+
+1. Extract the ZIP file.
+2. Open VS Code.
+3. Select File > Open Folder > CodeAlpha_WebScraping.
+4. Select Terminal > New Terminal.
+5. Run these commands one by one:
+
+   python -m venv .venv
+   .venv\Scripts\activate
+   pip install -r requirements.txt
+   python scraper.py
+   python analyze.py
+
+6. Check data/ for the CSV and JSON datasets.
+7. Check output/ for the charts and analysis-ready CSV.
+
+If 'python' is not recognized, install Python 3 and select
+the Python interpreter in VS Code. On some systems use 'py'
+instead of 'python'.
+
+IMPORTANT:
+The scraper needs an internet connection. The data files are
+generated when you run scraper.py; they are not fake sample data.
